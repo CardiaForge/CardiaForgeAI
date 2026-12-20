@@ -9,14 +9,16 @@ authors:
 repository-code: "https://github.com/CardiaForge/CardiaForgeAI"
 url: "https://github.com/CardiaForge"
 abstract: >-
-  CardiaForge is a cloud-based cardiac monitoring platform that transforms
-  raw heart rhythm data from wearable devices and medical-grade ECG systems
-  into clinically actionable insights using wavelet-based signal analysis.
-  The platform applies multi-scale wavelet decomposition (DWT, CWT, WPT, SWT, WST)
-  to RR interval time series, extracts comprehensive HRV features including
-  standard frequency bands (VLF, LF, HF) and nonlinear measures (sample entropy, DFA),
-  and enables comparison across patients and time frames. Validated against
-  PhysioNet MIT-BIH cardiac databases.
+  CardiaForge is a research platform for heart-rhythm data. It extracts
+  RR interval time series from consumer chest-strap recordings and clinical
+  ECG, applies multi-scale wavelet decomposition (DWT, CWT, WPT, SWT, WST),
+  extracts HRV features including standard frequency bands (VLF, LF, HF) and
+  nonlinear measures (sample entropy, DFA), and enables comparison across
+  subjects and time frames. It has been run on public PhysioNet databases,
+  including the MIT-BIH Arrhythmia and MIT-BIH Normal Sinus Rhythm databases;
+  the results can be browsed at https://cardiaforge.com/research.
+  Research use only: CardiaForge is not a medical device and does not diagnose
+  or treat any condition.
 keywords:
   - cardiac-analysis
   - wavelet-transform
@@ -31,8 +33,8 @@ keywords:
   - microservices
   - gRPC
 license: Apache-2.0
-version: 1.0.0
-date-released: "2026-07-24"
+version: 2.0.0
+date-released: "2026-12-20"
 doi: "10.5281/zenodo.19476939"
 identifiers:
   - type: doi

@@ -5,11 +5,13 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19476939.svg)](https://doi.org/10.5281/zenodo.19476939)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
-A cloud-based cardiac monitoring platform that transforms raw heart rhythm data from wearable devices and medical-grade ECG systems into clinically actionable insights using wavelet-based signal analysis.
+A research platform for heart-rhythm data: it applies wavelet-based signal analysis to RR interval series from consumer chest straps and clinical ECG.
+
+> **Research use only.** CardiaForge is not a medical device and does not diagnose or treat any condition.
 
 ## Overview
 
-CardiaForge applies multi-scale wavelet decomposition to RR interval time series extracted from ECG recordings, enabling Heart Rate Variability (HRV) analysis that goes beyond basic arrhythmia detection. The platform supports comparison across patients and time frames to identify clinically relevant cardiac patterns.
+CardiaForge applies multi-scale wavelet decomposition to RR interval time series extracted from ECG recordings, enabling Heart Rate Variability (HRV) analysis that goes beyond basic summary metrics. The platform supports comparison across subjects and time frames, to explore how heart-rhythm patterns change over time.
 
 ### Wavelet Transforms
 
@@ -38,10 +40,14 @@ CardiaForge applies multi-scale wavelet decomposition to RR interval time series
 
 CardiaForge is a polyglot microservices platform built with .NET 10 and Python 3.11, communicating over gRPC. See individual service repositories under the [CardiaForge](https://github.com/CardiaForge) organization.
 
-## Validated Against
+## Public Example Data
 
-- PhysioNet MIT-BIH Arrhythmia Database
-- PhysioNet MIT-BIH Normal Sinus Rhythm Database
+CardiaForge has been run on public PhysioNet databases, including:
+
+- MIT-BIH Arrhythmia Database
+- MIT-BIH Normal Sinus Rhythm Database
+
+The results can be browsed, without signing up, at [cardiaforge.com/research](https://cardiaforge.com/research).
 
 ## Citation
 
